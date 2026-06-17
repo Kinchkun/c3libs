@@ -1,0 +1,3 @@
+module httpclient;
+
+// extern fn int some_library_function();
